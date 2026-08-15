@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+    <Name value="Custom Troops"/>
+    <Id value="CustomTroops"/>
+    <Version value="v1.0.0"/>
+
+    <SingleplayerModule value="true"/>
+    <MultiplayerModule value="false"/>
+
+    <DependedModules>
+        <DependedModule Id="Native"/>
+        <DependedModule Id="SandBoxCore"/>
+        <DependedModule Id="Sandbox"/>
+    </DependedModules>
+
+    <SubModules>
+        <SubModule>
+            <Name value="CustomTroops"/>
+            <DLLName value="CustomTroops.dll"/>
+            <SubModuleClassType value="CustomTroops.SubModule"/>
+            <Tags>
+                <Tag key="DedicatedServerType" value="none"/>
+                <Tag key="IsNoRenderModeElement" value="false"/>
+            </Tags>
+        </SubModule>
+    </SubModules>
+
+    <Xmls>
+        <XmlNode>
+            <XmlName id="NPCCharacters" path="Imperial North"/>
+        </XmlNode>
+        <XmlNode>
+            <XmlName id="NPCCharacters" path="Imperial West"/>
+        </XmlNode>
+        <XmlNode>
+            <XmlName id="NPCCharacters" path="Imperial South"/>
+        </XmlNode>
+        <XmlNode>
+            <XmlName id="NPCCharacters" path="Aserai"/>
+        </XmlNode>
+    </Xmls>
+</Module>

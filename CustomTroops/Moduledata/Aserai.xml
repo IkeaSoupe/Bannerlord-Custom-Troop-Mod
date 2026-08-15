@@ -1,0 +1,486 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+  <NPCCharacter id="tdTroop_VS6HVrd0001OO" default_group="Infantry" level="6" is_basic_troop="true" name="Aserai Recruit" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="50" />
+      <skill id="Riding" value="0" />
+      <skill id="OneHanded" value="50" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="0" />
+      <skill id="Bow" value="0" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="50" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6JYL60000Do" />
+      <upgrade_target id="NPCCharacter.tdTroop_VS6WA1Y0001AQ" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.simple_back_sword_t2" />
+        <equipment slot="Item1" id="Item.hooked_cleaver" />
+        <equipment slot="Item2" id="Item.sling_wool" />
+        <equipment slot="Item3" id="Item.sling_stoneammo" />
+        <equipment slot="Head" id="Item.closed_head_scarf" />
+        <equipment slot="Cape" id="Item.female_hood" />
+        <equipment slot="Body" id="Item.sturgia_light_tunic" />
+        <equipment slot="Gloves" id="Item.leather_gloves" />
+        <equipment slot="Leg" id="Item.sturgia_boots_d" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6JYL60000Do" default_group="Infantry" level="11" name="Aserai Infantry" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="50" />
+      <skill id="OneHanded" value="110" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="110" />
+      <skill id="Bow" value="0" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="150" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6LMZh0001RW" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.aserai_sword_2_t2" />
+        <equipment slot="Item1" id="Item.southern_spear_3_t3" />
+        <equipment slot="Item2" id="Item.western_javelin_1_t2" />
+        <equipment slot="Item3" id="Item.bound_desert_round_shield" />
+        <equipment slot="Head" id="Item.tight_head_scarf" />
+        <equipment slot="Cape" id="Item.female_hood" />
+        <equipment slot="Body" id="Item.belted_leather_cuirass" />
+        <equipment slot="Gloves" id="Item.highland_gloves" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6LMZh0001RW" default_group="Infantry" level="16" name="Aserai Veteran Infantry" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="140" />
+      <skill id="Riding" value="100" />
+      <skill id="OneHanded" value="150" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="175" />
+      <skill id="Bow" value="0" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="160" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6MKsT0001FJ" />
+      <upgrade_target id="NPCCharacter.tdTroop_VS6OJgc0001mh" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.desert_long_sword_t4" />
+        <equipment slot="Item1" id="Item.eastern_spear_5_t5" />
+        <equipment slot="Item2" id="Item.eastern_javelin_1_t2" />
+        <equipment slot="Item3" id="Item.desert_oval_shield" />
+        <equipment slot="Head" id="Item.tight_head_scarf" />
+        <equipment slot="Cape" id="Item.female_hood" />
+        <equipment slot="Body" id="Item.belted_leather_cuirass" />
+        <equipment slot="Gloves" id="Item.highland_gloves" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6MKsT0001FJ" default_group="Infantry" level="21" name="Aserai Royal Guard" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="150" />
+      <skill id="Riding" value="100" />
+      <skill id="OneHanded" value="200" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="200" />
+      <skill id="Bow" value="0" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="200" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6NI510000r4" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.ridged_sabre_sword_t4" />
+        <equipment slot="Item1" id="Item.eastern_spear_5_t5" />
+        <equipment slot="Item2" id="Item.northern_javelin_3_t4" />
+        <equipment slot="Item3" id="Item.desert_oval_shield" />
+        <equipment slot="Head" id="Item.brass_aserai_helmet_open" />
+        <equipment slot="Cape" id="Item.chainmail_shoulder_armor" />
+        <equipment slot="Body" id="Item.aserai_armor_02" />
+        <equipment slot="Gloves" id="Item.mail_mitten" />
+        <equipment slot="Leg" id="Item.mail_chausses" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6NI510000r4" default_group="Infantry" level="26" name="Aserai Veteran Royal Guard" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="170" />
+      <skill id="Riding" value="100" />
+      <skill id="OneHanded" value="210" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="210" />
+      <skill id="Bow" value="0" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="210" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.aserai_noble_sword_2_t5" />
+        <equipment slot="Item1" id="Item.empire_polearm_2_t5" />
+        <equipment slot="Item2" id="Item.western_javelin_3_t4" />
+        <equipment slot="Item3" id="Item.desert_round_shield" />
+        <equipment slot="Head" id="Item.brass_aserai_helmet_b_closed" />
+        <equipment slot="Cape" id="Item.chainmail_shoulder_armor" />
+        <equipment slot="Body" id="Item.aserai_brass_plate_a" />
+        <equipment slot="Gloves" id="Item.mail_mitten_h" />
+        <equipment slot="Leg" id="Item.strapped_mail_chausses" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6OJgc0001mh" default_group="Cavalry" level="21" name="Aserai Cavalry" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="140" />
+      <skill id="Riding" value="140" />
+      <skill id="OneHanded" value="150" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="180" />
+      <skill id="Bow" value="0" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="180" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6OpuI0002X5" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.desert_long_sword_t4" />
+        <equipment slot="Item1" id="Item.eastern_spear_5_t5" />
+        <equipment slot="Item2" id="Item.eastern_javelin_1_t2" />
+        <equipment slot="Item3" id="Item.desert_oval_shield" />
+        <equipment slot="Head" id="Item.tight_head_scarf" />
+        <equipment slot="Cape" id="Item.female_hood" />
+        <equipment slot="Body" id="Item.belted_leather_cuirass" />
+        <equipment slot="Gloves" id="Item.highland_gloves" />
+        <equipment slot="Leg" id="Item.rough_tied_boots" />
+        <equipment slot="Horse" id="Item.aserai_horse_tournament" />
+        <equipment slot="HorseHarness" id="Item.light_harness" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6OpuI0002X5" default_group="Cavalry" level="26" name="Aserai Veteran Cavalry" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="140" />
+      <skill id="Riding" value="190" />
+      <skill id="OneHanded" value="160" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="190" />
+      <skill id="Bow" value="0" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="190" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6UkUI00028O" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.ridged_sabre_sword_t4" />
+        <equipment slot="Item1" id="Item.empire_lance_3_t5" />
+        <equipment slot="Item2" id="Item.generic_javelin_1_t3" />
+        <equipment slot="Item3" id="Item.northern_scouts_shield" />
+        <equipment slot="Head" id="Item.brass_aserai_helmet_b_open" />
+        <equipment slot="Cape" id="Item.chainmail_shoulder_armor" />
+        <equipment slot="Body" id="Item.aserai_chain_plate_armor_d" />
+        <equipment slot="Gloves" id="Item.mail_mitten_e" />
+        <equipment slot="Leg" id="Item.mail_cavalier_boots" />
+        <equipment slot="Horse" id="Item.t2_empire_horse" />
+        <equipment slot="HorseHarness" id="Item.northern_ring_barding" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6UkUI00028O" default_group="Cavalry" level="31" name="Aserai Royal Cavalry" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="140" />
+      <skill id="Riding" value="220" />
+      <skill id="OneHanded" value="220" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="220" />
+      <skill id="Bow" value="0" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="220" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.aserai_noble_sword_3_t5" />
+        <equipment slot="Item1" id="Item.empire_lance_3_t5" />
+        <equipment slot="Item2" id="Item.western_javelin_3_t4" />
+        <equipment slot="Item3" id="Item.ornate_adarga" />
+        <equipment slot="Head" id="Item.brass_aserai_helmet_b_closed" />
+        <equipment slot="Cape" id="Item.aserai_scale_shoulder_b" />
+        <equipment slot="Body" id="Item.aserai_full_scale_armor_on_chain" />
+        <equipment slot="Gloves" id="Item.mail_mitten_f" />
+        <equipment slot="Leg" id="Item.strapped_mail_chausses" />
+        <equipment slot="Horse" id="Item.t3_vlandia_horse" />
+        <equipment slot="HorseHarness" id="Item.chain_barding" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6WA1Y0001AQ" default_group="Ranged" level="11" name="Aserai Archer" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="25" />
+      <skill id="OneHanded" value="70" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="0" />
+      <skill id="Bow" value="110" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="50" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6XNMT0000Bz" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.aserai_sword_2_t2" />
+        <equipment slot="Item1" id="Item.composite_bow" />
+        <equipment slot="Item2" id="Item.default_arrows" />
+        <equipment slot="Item3" id="Item.default_arrows" />
+        <equipment slot="Head" id="Item.tight_head_scarf" />
+        <equipment slot="Cape" id="Item.a_brass_lamellar_shoulder_a" />
+        <equipment slot="Body" id="Item.southern_lamellar_armor" />
+        <equipment slot="Gloves" id="Item.northern_brass_bracers" />
+        <equipment slot="Leg" id="Item.wrapped_leather_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6XNMT0000Bz" default_group="Ranged" level="16" name="Aserai Veteran Archer" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="50" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="0" />
+      <skill id="Bow" value="140" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="50" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6Y22g0002OI" />
+      <upgrade_target id="NPCCharacter.tdTroop_VS6Zeoc0002UN" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.aserai_sword_2_t2" />
+        <equipment slot="Item1" id="Item.steppe_war_bow" />
+        <equipment slot="Item2" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item3" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Head" id="Item.tight_head_scarf" />
+        <equipment slot="Cape" id="Item.a_brass_lamellar_shoulder_a" />
+        <equipment slot="Body" id="Item.southern_lamellar_armor" />
+        <equipment slot="Gloves" id="Item.northern_brass_bracers" />
+        <equipment slot="Leg" id="Item.wrapped_leather_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6Y22g0002OI" default_group="Ranged" level="21" name="Aserai Royal Archers" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="175" />
+      <skill id="Riding" value="50" />
+      <skill id="OneHanded" value="175" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="0" />
+      <skill id="Bow" value="200" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="50" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6YmoL0002AK" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.ridged_sabre_sword_t4" />
+        <equipment slot="Item1" id="Item.steppe_war_bow" />
+        <equipment slot="Item2" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item3" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Head" id="Item.closed_desert_helmet" />
+        <equipment slot="Cape" id="Item.battanian_chainmail_shoulder_b" />
+        <equipment slot="Body" id="Item.aserai_armor_02" />
+        <equipment slot="Gloves" id="Item.mail_mitten_e" />
+        <equipment slot="Leg" id="Item.mail_chausses" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6YmoL0002AK" default_group="Ranged" level="26" name="Aserai Veteran Royal Archer" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="210" />
+      <skill id="Riding" value="50" />
+      <skill id="OneHanded" value="200" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="0" />
+      <skill id="Bow" value="210" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="50" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.ridged_sabre_sword_t4" />
+        <equipment slot="Item1" id="Item.noble_bow" />
+        <equipment slot="Item2" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item3" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Head" id="Item.brass_aserai_helmet_closed" />
+        <equipment slot="Cape" id="Item.aserai_scale_shoulder_b" />
+        <equipment slot="Body" id="Item.aserai_brass_plate_a" />
+        <equipment slot="Gloves" id="Item.mail_mitten_e" />
+        <equipment slot="Leg" id="Item.strapped_mail_chausses" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6Zeoc0002UN" default_group="HorseArcher" level="21" name="Aserai Cavalry Archer" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="140" />
+      <skill id="OneHanded" value="120" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="0" />
+      <skill id="Bow" value="120" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="50" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6aANd0001SL" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.aserai_sword_2_t2" />
+        <equipment slot="Item1" id="Item.steppe_war_bow" />
+        <equipment slot="Item2" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item3" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Head" id="Item.tight_head_scarf" />
+        <equipment slot="Cape" id="Item.a_brass_lamellar_shoulder_a" />
+        <equipment slot="Body" id="Item.southern_lamellar_armor" />
+        <equipment slot="Gloves" id="Item.northern_brass_bracers" />
+        <equipment slot="Leg" id="Item.wrapped_leather_boots" />
+        <equipment slot="Horse" id="Item.khuzait_horse_tournament" />
+        <equipment slot="HorseHarness" id="Item.light_harness" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6aANd0001SL" default_group="HorseArcher" level="26" name="Aserai Veteran Cavalry Archer" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="175" />
+      <skill id="OneHanded" value="150" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="0" />
+      <skill id="Bow" value="175" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="50" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS6aePh0000Aw" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.ridged_sabre_sword_t4" />
+        <equipment slot="Item1" id="Item.steppe_war_bow" />
+        <equipment slot="Item2" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item3" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Head" id="Item.closed_desert_helmet" />
+        <equipment slot="Cape" id="Item.battanian_chainmail_shoulder_b" />
+        <equipment slot="Body" id="Item.aserai_armor_02" />
+        <equipment slot="Gloves" id="Item.mail_mitten_e" />
+        <equipment slot="Leg" id="Item.mail_chausses" />
+        <equipment slot="Horse" id="Item.desert_war_horse" />
+        <equipment slot="HorseHarness" id="Item.northern_light_harness" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS6aePh0000Aw" default_group="HorseArcher" level="31" name="Aserai Royal Cavalry Archer" is_female="false" occupation="Soldier" culture="Culture.aserai">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="200" />
+      <skill id="OneHanded" value="175" />
+      <skill id="TwoHanded" value="0" />
+      <skill id="Polearm" value="0" />
+      <skill id="Bow" value="200" />
+      <skill id="Crossbow" value="0" />
+      <skill id="Throwing" value="50" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.ridged_sabre_sword_t4" />
+        <equipment slot="Item1" id="Item.noble_bow" />
+        <equipment slot="Item2" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item3" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Head" id="Item.brass_aserai_helmet_closed" />
+        <equipment slot="Cape" id="Item.aserai_scale_shoulder_b" />
+        <equipment slot="Body" id="Item.aserai_brass_plate_a" />
+        <equipment slot="Gloves" id="Item.mail_mitten_e" />
+        <equipment slot="Leg" id="Item.strapped_mail_chausses" />
+        <equipment slot="Horse" id="Item.desert_war_horse" />
+        <equipment slot="HorseHarness" id="Item.chain_horse_harness" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

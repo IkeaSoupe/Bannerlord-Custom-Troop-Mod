@@ -1,0 +1,441 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+  <NPCCharacter id="tdTroop_VS7Wpll0000F2" default_group="Ranged" level="1" is_basic_troop="true" name="Imperial North Recruit" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="45" />
+      <skill id="OneHanded" value="35" />
+      <skill id="TwoHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="50" />
+      <skill id="Crossbow" value="50" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7Y4Qp0001CI" />
+      <upgrade_target id="NPCCharacter.tdTroop_VS7aoFP0002ae" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.steppe_bow" />
+        <equipment slot="Item1" id="Item.default_arrows" />
+        <equipment slot="Item2" id="Item.default_arrows" />
+        <equipment slot="Item3" id="Item.narrow_sword_t3" />
+        <equipment slot="Head" id="Item.arming_coif" />
+        <equipment slot="Cape" id="Item.stitched_leather_shoulders" />
+        <equipment slot="Body" id="Item.nordic_sloven_leather" />
+        <equipment slot="Gloves" id="Item.steppe_leather_vambraces" />
+        <equipment slot="Leg" id="Item.woven_leather_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7Y4Qp0001CI" default_group="Infantry" level="6" name="Imperial North Infantry" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="60" />
+      <skill id="Riding" value="45" />
+      <skill id="OneHanded" value="60" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="50" />
+      <skill id="Crossbow" value="50" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7Z5QY00017I" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.narrow_sword_t3" />
+        <equipment slot="Item1" id="Item.western_2hsword_t3" />
+        <equipment slot="Item2" id="Item.old_horsemans_kite_shield" />
+        <equipment slot="Head" id="Item.segmented_cervelliere_over_mail" />
+        <equipment slot="Cape" id="Item.aserai_horseman_shoulder" />
+        <equipment slot="Body" id="Item.aserai_horseman_armor" />
+        <equipment slot="Gloves" id="Item.studded_leather_vambraces" />
+        <equipment slot="Leg" id="Item.woven_leather_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7Z5QY00017I" default_group="Infantry" level="11" name="Imperial North Veteran Infantry" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="80" />
+      <skill id="Riding" value="50" />
+      <skill id="OneHanded" value="80" />
+      <skill id="TwoHanded" value="90" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="50" />
+      <skill id="Crossbow" value="50" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7ZPaP0000G9" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.narrow_sword_t3" />
+        <equipment slot="Item1" id="Item.western_2hsword_t3" />
+        <equipment slot="Item2" id="Item.old_horsemans_kite_shield" />
+        <equipment slot="Head" id="Item.segmented_cervelliere_over_mail" />
+        <equipment slot="Cape" id="Item.aserai_horseman_shoulder" />
+        <equipment slot="Body" id="Item.aserai_horseman_armor" />
+        <equipment slot="Gloves" id="Item.studded_leather_vambraces" />
+        <equipment slot="Leg" id="Item.woven_leather_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7ZPaP0000G9" default_group="Infantry" level="16" name="Imperial North Skilled Infantry" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="120" />
+      <skill id="Riding" value="75" />
+      <skill id="OneHanded" value="125" />
+      <skill id="TwoHanded" value="130" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="50" />
+      <skill id="Crossbow" value="50" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7ZedW0001zH" />
+      <upgrade_target id="NPCCharacter.tdTroop_VS7d9uw0001qD" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.narrow_sword_t3" />
+        <equipment slot="Item1" id="Item.western_2hsword_t3" />
+        <equipment slot="Item2" id="Item.old_horsemans_kite_shield" />
+        <equipment slot="Head" id="Item.segmented_cervelliere_over_mail" />
+        <equipment slot="Cape" id="Item.aserai_horseman_shoulder" />
+        <equipment slot="Body" id="Item.aserai_horseman_armor" />
+        <equipment slot="Gloves" id="Item.studded_leather_vambraces" />
+        <equipment slot="Leg" id="Item.woven_leather_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7ZedW0001zH" default_group="Infantry" level="21" name="Imperial North Heavy Infantry" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="150" />
+      <skill id="Riding" value="75" />
+      <skill id="OneHanded" value="155" />
+      <skill id="TwoHanded" value="160" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="50" />
+      <skill id="Crossbow" value="50" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7aWxD000121" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.khuzait_noble_sword_2_t5" />
+        <equipment slot="Item1" id="Item.western_2hsword_t3" />
+        <equipment slot="Item2" id="Item.stronger_footmans_wicker_shield" />
+        <equipment slot="Head" id="Item.ridged_northernhelm" />
+        <equipment slot="Cape" id="Item.pauldron_over_scale_armor" />
+        <equipment slot="Body" id="Item.khuzait_lamellar_strapped" />
+        <equipment slot="Gloves" id="Item.northern_plated_gloves" />
+        <equipment slot="Leg" id="Item.northern_plated_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7aWxD000121" default_group="Infantry" level="26" name="Imperial North Skilled Heavy Infantry" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="180" />
+      <skill id="Riding" value="75" />
+      <skill id="OneHanded" value="180" />
+      <skill id="TwoHanded" value="185" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="50" />
+      <skill id="Crossbow" value="50" />
+      <skill id="Throwing" value="50" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.khuzait_noble_sword_2_t5" />
+        <equipment slot="Item1" id="Item.western_2hsword_t3" />
+        <equipment slot="Item2" id="Item.stronger_footmans_wicker_shield" />
+        <equipment slot="Head" id="Item.ridged_northernhelm" />
+        <equipment slot="Cape" id="Item.pauldron_over_scale_armor" />
+        <equipment slot="Body" id="Item.khuzait_lamellar_strapped" />
+        <equipment slot="Gloves" id="Item.northern_plated_gloves" />
+        <equipment slot="Leg" id="Item.northern_plated_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7aoFP0002ae" default_group="Ranged" level="6" name="Imperial North Archer" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="80" />
+      <skill id="Riding" value="35" />
+      <skill id="OneHanded" value="60" />
+      <skill id="TwoHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="80" />
+      <skill id="Crossbow" value="80" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7bOgp00006Q" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.steppe_heavy_bow" />
+        <equipment slot="Item1" id="Item.steppe_arrows" />
+        <equipment slot="Item2" id="Item.steppe_arrows" />
+        <equipment slot="Item3" id="Item.narrow_sword_t3" />
+        <equipment slot="Head" id="Item.padded_leather_cape" />
+        <equipment slot="Cape" id="Item.padded_leather_shoulders" />
+        <equipment slot="Body" id="Item.padded_leather_shirt" />
+        <equipment slot="Gloves" id="Item.steppe_leather_vambraces" />
+        <equipment slot="Leg" id="Item.sturgia_boots_b" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7bOgp00006Q" default_group="Ranged" level="11" name="Imperial North Veteran Archer" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="35" />
+      <skill id="OneHanded" value="80" />
+      <skill id="TwoHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="110" />
+      <skill id="Crossbow" value="80" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7bhOJ000071" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.steppe_heavy_bow" />
+        <equipment slot="Item1" id="Item.steppe_arrows" />
+        <equipment slot="Item2" id="Item.steppe_arrows" />
+        <equipment slot="Item3" id="Item.narrow_sword_t3" />
+        <equipment slot="Head" id="Item.padded_leather_cape" />
+        <equipment slot="Cape" id="Item.padded_leather_shoulders" />
+        <equipment slot="Body" id="Item.padded_leather_shirt" />
+        <equipment slot="Gloves" id="Item.steppe_leather_vambraces" />
+        <equipment slot="Leg" id="Item.sturgia_boots_b" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7bhOJ000071" default_group="Ranged" level="16" name="Imperial North Skilled Archer" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="120" />
+      <skill id="Riding" value="35" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="150" />
+      <skill id="Crossbow" value="80" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7c2m00000Lj" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.steppe_war_bow" />
+        <equipment slot="Item1" id="Item.steppe_arrows" />
+        <equipment slot="Item2" id="Item.steppe_arrows" />
+        <equipment slot="Item3" id="Item.narrow_sword_t3" />
+        <equipment slot="Head" id="Item.padded_leather_cape" />
+        <equipment slot="Cape" id="Item.padded_leather_shoulders" />
+        <equipment slot="Body" id="Item.padded_leather_shirt" />
+        <equipment slot="Gloves" id="Item.steppe_leather_vambraces" />
+        <equipment slot="Leg" id="Item.sturgia_boots_b" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7c2m00000Lj" default_group="Ranged" level="21" name="Imperial North Bow Master" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="140" />
+      <skill id="Riding" value="35" />
+      <skill id="OneHanded" value="120" />
+      <skill id="TwoHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="180" />
+      <skill id="Crossbow" value="80" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7ce6J0000NT" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.steppe_war_bow" />
+        <equipment slot="Item1" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item2" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item3" id="Item.narrow_sword_t3" />
+        <equipment slot="Head" id="Item.empire_battle_crown_west" />
+        <equipment slot="Cape" id="Item.varangian_bra_mail" />
+        <equipment slot="Body" id="Item.empire_legion_a" />
+        <equipment slot="Gloves" id="Item.decorated_imperial_gauntlets" />
+        <equipment slot="Leg" id="Item.decorated_imperial_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7ce6J0000NT" default_group="Ranged" level="26" name="Imperial North Hero" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="220" />
+      <skill id="Riding" value="35" />
+      <skill id="OneHanded" value="150" />
+      <skill id="TwoHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="220" />
+      <skill id="Crossbow" value="80" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7cu2P0001so" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.steppe_war_bow" />
+        <equipment slot="Item1" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item2" id="Item.heavy_steppe_arrows" />
+        <equipment slot="Item3" id="Item.narrow_sword_t3" />
+        <equipment slot="Head" id="Item.empire_battle_crown_west" />
+        <equipment slot="Cape" id="Item.varangian_bra_mail" />
+        <equipment slot="Body" id="Item.empire_legion_a" />
+        <equipment slot="Gloves" id="Item.decorated_imperial_gauntlets" />
+        <equipment slot="Leg" id="Item.decorated_imperial_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7cu2P0001so" default_group="Ranged" level="31" name="Imperial North Champion" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="220" />
+      <skill id="Riding" value="35" />
+      <skill id="OneHanded" value="150" />
+      <skill id="TwoHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="220" />
+      <skill id="Crossbow" value="80" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.noble_long_bow" />
+        <equipment slot="Item1" id="Item.piercing_arrows" />
+        <equipment slot="Item2" id="Item.piercing_arrows" />
+        <equipment slot="Item3" id="Item.narrow_sword_t3" />
+        <equipment slot="Head" id="Item.empire_battle_crown_west" />
+        <equipment slot="Cape" id="Item.varangian_bra_mail" />
+        <equipment slot="Body" id="Item.empire_legion_a" />
+        <equipment slot="Gloves" id="Item.decorated_imperial_gauntlets" />
+        <equipment slot="Leg" id="Item.decorated_imperial_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7d9uw0001qD" default_group="Cavalry" level="21" name="Imperial North Light Cavalry" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="120" />
+      <skill id="Riding" value="160" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="130" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="50" />
+      <skill id="Crossbow" value="50" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.tdTroop_VS7dSJD0000Vv" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.narrow_sword_t3" />
+        <equipment slot="Item1" id="Item.western_2hsword_t3" />
+        <equipment slot="Item2" id="Item.old_horsemans_kite_shield" />
+        <equipment slot="Head" id="Item.segmented_cervelliere_over_mail" />
+        <equipment slot="Cape" id="Item.aserai_horseman_shoulder" />
+        <equipment slot="Body" id="Item.aserai_horseman_armor" />
+        <equipment slot="Gloves" id="Item.studded_leather_vambraces" />
+        <equipment slot="Leg" id="Item.woven_leather_boots" />
+        <equipment slot="Horse" id="Item.t2_empire_horse" />
+        <equipment slot="HorseHarness" id="Item.northern_ring_barding" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="tdTroop_VS7dSJD0000Vv" default_group="Cavalry" level="26" name="Imperial North Elite Light Cavalry" is_female="false" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <BodyProperties version="4" age="21.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+      <BodyPropertiesMax version="4" age="39" weight="0.7223" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="120" />
+      <skill id="Riding" value="190" />
+      <skill id="OneHanded" value="150" />
+      <skill id="TwoHanded" value="180" />
+      <skill id="Polearm" value="35" />
+      <skill id="Bow" value="50" />
+      <skill id="Crossbow" value="50" />
+      <skill id="Throwing" value="35" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.khuzait_noble_sword_2_t5" />
+        <equipment slot="Item1" id="Item.western_2hsword_t3" />
+        <equipment slot="Item2" id="Item.vlandia_infantry_shield_a" />
+        <equipment slot="Head" id="Item.segmented_cervelliere_over_mail" />
+        <equipment slot="Cape" id="Item.aserai_horseman_shoulder" />
+        <equipment slot="Body" id="Item.aserai_horseman_armor" />
+        <equipment slot="Gloves" id="Item.studded_leather_vambraces" />
+        <equipment slot="Leg" id="Item.woven_leather_boots" />
+        <equipment slot="Horse" id="Item.t2_empire_horse" />
+        <equipment slot="HorseHarness" id="Item.northern_ring_barding" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>
